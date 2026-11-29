@@ -1,4 +1,4 @@
- this is the documentation of basics.cpp / my notes
+ this is the documentation of basics.cpp / my notes / may look buggy cus i didnt include the pics lol
 C++ notes
 
 - using  tolower function for char
