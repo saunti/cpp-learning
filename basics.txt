@@ -1,0 +1,174 @@
+ this is the documentation of basics.cpp / my notes
+C++ notes
+
+- using  tolower function for char
+
+-nested if statements you can do else if
+if (condition1) {
+  // block of code to be executed if condition1 is true
+} else if (condition2) {
+  // block of code to be executed if condition1 is false and condition2 is true
+} else {
+  // block of code to be executed if both conditions are false
+} 
+
+
+- the reason we do them is because else can check conditions. So we alternatively use else if
+
+
+Why we avoid spamming ifs for things like grades:
+If you used a bunch of standalone if statements for a grading system, a student with a 95 would trigger the if (score >= 60), if (score >= 70), if (score >= 80), and if (score >= 90) conditions all at once, printing out every single passing message!
+
+
+It honestly depends on the situation-
+
+
+
+– can use || as a or statement 
+
+- We can also use && as a and statement
+
+
+When using a variable in a if statements you can skip the == c++ automatically puts it to true if you just put the boolean
+bool BeatGameYet;
+std::cout << "have you beat the game yet?\n 1:yes\n 0: no";
+std::cin >> BeatGameYet;
+if (BeatGameYet)
+{
+	std::cout << "you can play impossible mode";
+}
+
+- ! means  NOT
+
+else if (difficulty == "impossible" && BeatGameYet){
+	std::cout << "LOL good luck bro";
+}
+else if (difficulty == "impossible" && !BeatGameYet) {
+	std::cout << "you havent beat the gameyet";
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+– switch statements:
+
+switch(){
+
+
+}
+
+
+Example:
+int snackButton = 3;
+
+switch (snackButton) {
+    case 1:
+        cout << "You get an apple!";
+        break;
+    
+    case 2:
+        cout << "You get a bag of chips!";
+        break;
+    
+    case 3:
+        cout << "You get chocolate!"; // This one matches!
+        break;
+        
+    default:
+        cout << "We don't have that button!";
+}
+
+
+
+Give our variable that we pass in a value and depending on the case itll forward to that option in this case its chocolate because the int value is 3, we can also do it with chars, ALTHOUGH, switch statements cant be used for strings aka std::string.
+
+
+The break keyword is necessary it tells or program to stop if that is the case
+
+
+
+
+
+
+
+
+Void functions -
+A void function is a function that is typeless and doesnt return anything like we dont need to return anything like return 0;
+
+Heres our example and we define the code say what its going to do and everything.
+
+
+#include <iostream>
+#include <string>
+
+void playGame();  // defining it
+
+
+int main() {
+	std::cout << "do you want to play a game? (y/n): ";
+	std::string input;
+	std::cin >> input;
+
+	if (tolower(input[0]) == 'y')
+	{
+		std::cout << "Great! Let's play a game!" << std::endl;
+		bool BeatGameYet;
+		std::cout << "have you beat the game yet?\n 1:yes\n 0:no\n";
+		std::cin >> BeatGameYet;
+		if (BeatGameYet)
+		{
+			std::cout << "you can play impossible mode\n";
+			playGame();    – defining here aswell
+		}
+		else
+		{
+
+		std::cout << "select a difficulty level\n";
+		std::cout << "0: easy\n";
+		std::cout << "1: medium\n";
+		std::cout << "2: hard\n";
+		int difficulty;
+		std::cin >> difficulty;
+
+		switch (difficulty) {
+		case 0: // easy
+		case 1: // medium
+		case 2: // hard
+			playGame();
+			break;
+		default:
+			std::cout << "bro what?\n";
+			break;
+		}
+	}
+	}
+		else if (input == "n")
+		{
+			std::cout << "Maybe next time!" << std::endl;
+
+		}
+		return 0;
+		system("pause");
+	}
+
+void playGame() 
+{
+	std::cout << "Playing game... \n";
+}
+               We define the function OUTSIDE of int main()
