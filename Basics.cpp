@@ -1,5 +1,4 @@
-// this is my code that im changing while watching the caleb curry 4 hour course(may be finished by the time u see this ill write finished if i am), 
-// my notes will be in a seperate file / my documentation ( i was taking notes in google docs and in my notebook while watching)
+// finished he moved on to another project towards the end of the course
 	#include <iostream>
 	#include <string>
 	#include <cstdlib>
