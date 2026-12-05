@@ -1,4 +1,4 @@
-// 12/4/26 not done yet
+// 12/4/26 not done yet.
 #include <iostream>
 #include <string>
 #include <array>
